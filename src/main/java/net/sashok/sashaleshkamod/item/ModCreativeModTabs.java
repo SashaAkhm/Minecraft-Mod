@@ -15,7 +15,7 @@ public class ModCreativeModTabs {
     public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TABS =
             DeferredRegister.create(Registries.CREATIVE_MODE_TAB, SashaleshkaMod.MOD_ID);
 
-    public static final RegistryObject<CreativeModeTab> MOD_TAB = CREATIVE_MODE_TABS.register("sashaleshka_tab",
+    public static final RegistryObject<CreativeModeTab> SASHALESHKA_TAB = CREATIVE_MODE_TABS.register("sashaleshka_tab",
             () -> CreativeModeTab.builder().icon(() -> new ItemStack(ModItems.SAPPHIRE.get()))
                     .title(Component.translatable("creativetab.sashaleshka_tab"))
                     .displayItems((pParameters, pOutput) -> {
