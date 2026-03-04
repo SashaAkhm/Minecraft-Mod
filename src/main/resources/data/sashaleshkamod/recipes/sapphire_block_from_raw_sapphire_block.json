@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "$#$",
+    "#&#",
+    "$#$"
+  ],
+  "key": {
+    "$": {
+      "item": "sashaleshkamod:sapphire"
+    },
+    "#": {
+      "item": "sashaleshkamod:raw_sapphire"
+    },
+    "&": {
+      "item": "sashaleshkamod:raw_sapphire_block"
+    }
+
+  },
+  "result": {
+    "item": "sashaleshkamod:sapphire_block"
+  }
+}
